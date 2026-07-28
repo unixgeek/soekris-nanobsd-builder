@@ -4,7 +4,6 @@ cpu		I586_CPU
 
 hints		"NET5501.hints"
 
-options		COMPAT_FREEBSD11	# Needed for Rust
 options		CPU_SOEKRIS
 options		CPU_ELAN
 options		CPU_GEODE

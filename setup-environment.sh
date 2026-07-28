@@ -1,7 +1,8 @@
 #!/bin/sh -ex
 
 # Install source distribution.
-fetch -o - http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/amd64/13.3-RELEASE/src.txz | tar -x -J -C / -f -
+# todo version as arg
+fetch -o - https://download.freebsd.org/releases/amd64/amd64/14.4-RELEASE/src.txz | tar -x -J -C / -f -
 
 # System automatically applies updates at first boot, but that is before the source distribution is installed, so
 # we need to update that.
