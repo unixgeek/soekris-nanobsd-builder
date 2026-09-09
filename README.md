@@ -22,7 +22,7 @@ scp -r build-nanobsd.sh setup-environment.sh net5501/ root@192.168.122.229:/root
 
 3. Copy image to the Soekris device.
 
-       dd if=/usr/obj/nanobsd.net5501/_.disk.image | ssh root@net5501 "sh /root/update" drop sh
+       dd if=/usr/obj/nanobsd.net5501/_.disk.image | ssh root@net5501 "/root/update"
 
 4. Reboot Soekris device.
 
@@ -32,8 +32,8 @@ Reminder to self on how to skim over changes outside of release notes.
 * Check source code.
 
       git clone https://github.com/freebsd/freebsd-src
-      CURRENT=14.3.0
-      NEXT=14.4.0
+      CURRENT=14.4.0
+      NEXT=14.5.0
       git diff release/${CURRENT}..release/${NEXT} share/man/man5/src.conf.5
       git diff release/${CURRENT}..release/${NEXT} tools/tools/nanobsd
       git diff release/${CURRENT}..release/${NEXT} sys/i386/conf/GENERIC
